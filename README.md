@@ -1,43 +1,55 @@
 <div align="center">
 
-Fabiola Patero
+Hi, I’m Fabiola!
 
-Computer Science Student | Web & App Developer
+Computer Science Student | Aspiring Web & App Developer
 
-Building ideas into digital experiences.
+Exploring technology, building ideas, and learning something new along the way.
 
 </div>
-◈ About Me
+
+⸻
+
+✦ About Me
 
 * Third-year Computer Science student.
 * Interested in web development, app development, and UI/UX design.
-* Enjoy creating functional and visually appealing projects.
-* Always learning and exploring new technologies.
+* I enjoy turning creative ideas into functional projects.
+* Always curious to learn new tools and technologies.
 
-◈ Tech Stack
+⸻
+
+⌘ Tech Stack
 
 Languages
-
 HTML CSS JavaScript Python Java
 
 Tools & Technologies
-
 VS Code GitHub MongoDB Node.js Express.js
 
-◈ Featured Project
+⸻
+
+◇ Featured Project
 
 FITTED — Personal Digital Wardrobe
 
-A full-stack Progressive Web Application for managing clothing collections and planning outfits.
+A Progressive Web Application that helps users organize their wardrobe and plan outfits.
 
-◈ Currently Exploring
+⸻
 
-* Frontend Development
-* Full-Stack Development
+↗ Currently Learning
+
+* Frontend & Full-Stack Development
+* JavaScript
 * UI/UX Design
 * Progressive Web Applications
+
+⸻
+
 <div align="center">
 
-Learning • Building • Growing
+Thanks for stopping by!
+
+Made with curiosity and a love for learning.
 
 </div>
