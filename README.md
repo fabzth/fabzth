@@ -1,16 +1,10 @@
-<div align="center">
-
 Hi, I'm Fabiola!
 
 Computer Science Student | Web & App Developer
 
 Exploring technology, building ideas, and learning something new along the way.
 
-⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
-
-</div>
-
-✦ About Me
+✦ About Me ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 I’m a third-year Computer Science student interested in web development, app development, and creative design.
 
@@ -21,9 +15,7 @@ I enjoy exploring new technologies, experimenting with ideas, and turning concep
 * 03 Enjoy creating clean and user-friendly interfaces.
 * 04 Always open to learning something new.
 
-⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
-
-⌘ Technologies & Tools
+⌘ Technologies & Tools ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Languages
 
@@ -37,9 +29,7 @@ Development Tools
 
 VS Code · GitHub · MongoDB Compass · Canva
 
-⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
-
-◇ Featured Project
+◇ Current Project ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 FITTED — Personal Digital Wardrobe
 
@@ -49,9 +39,7 @@ Designed to help users organize their clothing collections, create outfits, and 
 
 Built with: HTML · CSS · JavaScript · Node.js · Express.js · MongoDB
 
-⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
-
-↗ Currently Learning
+↗ Currently Learning ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 * Frontend Development
 * Full-Stack Web Development
@@ -59,17 +47,12 @@ Built with: HTML · CSS · JavaScript · Node.js · Express.js · MongoDB
 * UI/UX Design
 * Progressive Web Applications
 
-⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
-
-☰ A Little More About Me
+☰ A Little More About Me ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Outside of coding, I enjoy creative projects, visual design, and discovering new ways technology can improve everyday experiences.
 
 I’m always happy to learn, collaborate, and connect with other developers.
 
-⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
-
-<div align="center">
 
 Thanks for stopping by!
 
