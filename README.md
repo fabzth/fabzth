@@ -12,10 +12,10 @@ I’m a third-year Computer Science student interested in web development, app d
 
 I enjoy exploring new technologies, experimenting with ideas, and turning concepts into functional projects.
 
-* 1 Currently developing my web development skills.
-* 2 Interested in frontend and full-stack development.
-* 3 Enjoy creating clean and user-friendly interfaces.
-* 4 Always open to learning something new.
+* 01 Currently developing my web development skills.
+* 02 Interested in frontend and full-stack development.
+* 03 Enjoy creating clean and user-friendly interfaces.
+* 04 Always open to learning something new.
 
 **𑣲ᢉ𐭩 Technologies & Tools** 
 
