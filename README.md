@@ -12,8 +12,6 @@ Currently exploring the world of web development, creative technology, and UI/UX
 
 </div>
 
-⸻
-
 ୨୧ About Me
 
 * 🎓 Third-year Computer Science undergraduate.
@@ -21,8 +19,6 @@ Currently exploring the world of web development, creative technology, and UI/UX
 * 🎨 Passionate about creative design and user-friendly interfaces.
 * 🌱 Constantly learning, experimenting, and building new things.
 * ✨ I enjoy bringing creative ideas to life through technology.
-
-⸻
 
 ୨୧ Tech & Tools
 
@@ -34,7 +30,6 @@ Tools & Technologies
 
 VS Code · GitHub · MongoDB · Node.js · Express.js · Canva
 
-⸻
 
 ୨୧ What I’m Working On
 
@@ -51,7 +46,6 @@ Currently Learning
 * Full-Stack Web Development
 * Building Progressive Web Applications
 
-⸻
 
 ୨୧ Let’s Connect
 
