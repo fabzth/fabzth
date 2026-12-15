@@ -1,61 +1,41 @@
 <div align="center">
 
-✦ Hello, I’m Fabiola!
+Fabiola Patero
 
-Computer Science Student · Aspiring Web & App Developer
+Computer Science Student | Web & App Developer
 
-Turning ideas into digital experiences.
-
-<br>
-
-Currently exploring the world of web development, creative technology, and UI/UX design.
+Building ideas into digital experiences.
 
 </div>
+◈ About Me
 
-୨୧ About Me
+* Third-year Computer Science student.
+* Interested in web development, app development, and UI/UX design.
+* Enjoy creating functional and visually appealing projects.
+* Always learning and exploring new technologies.
 
-* 🎓 Third-year Computer Science undergraduate.
-* 💻 Interested in frontend and full-stack development.
-* 🎨 Passionate about creative design and user-friendly interfaces.
-* 🌱 Constantly learning, experimenting, and building new things.
-* ✨ I enjoy bringing creative ideas to life through technology.
-
-୨୧ Tech & Tools
+◈ Tech Stack
 
 Languages
-
-HTML · CSS · JavaScript · Python · Java
+HTML CSS JavaScript Python Java
 
 Tools & Technologies
+VS Code GitHub MongoDB Node.js Express.js
 
-VS Code · GitHub · MongoDB · Node.js · Express.js · Canva
-
-
-୨୧ What I’m Working On
+◈ Featured Project
 
 FITTED — Personal Digital Wardrobe
 
-A personal digital wardrobe and outfit-planning Progressive Web Application.
+A full-stack Progressive Web Application for managing clothing collections and planning outfits.
 
-Exploring full-stack development, REST APIs, database management, responsive design, and offline functionality.
-
-Currently Learning
+◈ Currently Exploring
 
 * Frontend Development
-* JavaScript & UI/UX
-* Full-Stack Web Development
-* Building Progressive Web Applications
-
-
-୨୧ Let’s Connect
-
-I’m always open to learning, collaborating, and connecting with other developers!
-
-<br>
+* Full-Stack Development
+* UI/UX Design
+* Progressive Web Applications
 <div align="center">
 
-Learning something new with every line of code.
-
-Thanks for stopping by! ♡
+Learning • Building • Growing
 
 </div>
