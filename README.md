@@ -17,9 +17,11 @@ Building ideas into digital experiences.
 ◈ Tech Stack
 
 Languages
+
 HTML CSS JavaScript Python Java
 
 Tools & Technologies
+
 VS Code GitHub MongoDB Node.js Express.js
 
 ◈ Featured Project
