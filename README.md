@@ -1,55 +1,78 @@
 <div align="center">
 
-Hi, I’m Fabiola!
+Hi, I'm Fabiola!
 
-Computer Science Student | Aspiring Web & App Developer
+Computer Science Student | Web & App Developer
 
 Exploring technology, building ideas, and learning something new along the way.
 
-</div>
+⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
 
-⸻
+</div>
 
 ✦ About Me
 
-* Third-year Computer Science student.
-* Interested in web development, app development, and UI/UX design.
-* I enjoy turning creative ideas into functional projects.
-* Always curious to learn new tools and technologies.
+I’m a third-year Computer Science student interested in web development, app development, and creative design.
 
-⸻
+I enjoy exploring new technologies, experimenting with ideas, and turning concepts into functional projects.
 
-⌘ Tech Stack
+* 01 Currently developing my web development skills.
+* 02 Interested in frontend and full-stack development.
+* 03 Enjoy creating clean and user-friendly interfaces.
+* 04 Always open to learning something new.
+
+⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
+
+⌘ Technologies & Tools
 
 Languages
-HTML CSS JavaScript Python Java
 
-Tools & Technologies
-VS Code GitHub MongoDB Node.js Express.js
+HTML · CSS · JavaScript · Python · Java
 
-⸻
+Frameworks & Technologies
+
+Node.js · Express.js · MongoDB
+
+Development Tools
+
+VS Code · GitHub · MongoDB Compass · Canva
+
+⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
 
 ◇ Featured Project
 
 FITTED — Personal Digital Wardrobe
 
-A Progressive Web Application that helps users organize their wardrobe and plan outfits.
+A personal digital wardrobe and outfit-planning Progressive Web Application.
 
-⸻
+Designed to help users organize their clothing collections, create outfits, and manage their wardrobes.
+
+Built with: HTML · CSS · JavaScript · Node.js · Express.js · MongoDB
+
+⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
 
 ↗ Currently Learning
 
-* Frontend & Full-Stack Development
+* Frontend Development
+* Full-Stack Web Development
 * JavaScript
 * UI/UX Design
 * Progressive Web Applications
 
-⸻
+⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
+
+☰ A Little More About Me
+
+Outside of coding, I enjoy creative projects, visual design, and discovering new ways technology can improve everyday experiences.
+
+I’m always happy to learn, collaborate, and connect with other developers.
+
+⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻ ⸻
 
 <div align="center">
 
 Thanks for stopping by!
 
-Made with curiosity and a love for learning.
+Learning · Creating · Growing
 
 </div>
